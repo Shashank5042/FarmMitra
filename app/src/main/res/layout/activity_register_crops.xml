@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Header -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/rounded_button"
+            android:backgroundTint="#F0FFF4"
+            android:src="@android:drawable/ic_menu_revert"
+            android:layout_centerVertical="true"
+            app:tint="#2D8A4E"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="@string/registration"
+            android:textColor="#1A202C"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <!-- Stepper -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="16dp">
+
+        <!-- Step 1 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@android:drawable/checkbox_on_background"
+                app:tint="#22C55E"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/step_basic"
+                android:textSize="11sp"
+                android:textColor="#718096"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <View
+            android:layout_width="30dp"
+            android:layout_height="3dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Step 2 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@android:drawable/checkbox_on_background"
+                app:tint="#22C55E"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/step_security"
+                android:textSize="11sp"
+                android:textColor="#718096"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <View
+            android:layout_width="30dp"
+            android:layout_height="3dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Step 3 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@android:drawable/checkbox_on_background"
+                app:tint="#22C55E"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/step_location"
+                android:textSize="11sp"
+                android:textColor="#718096"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <View
+            android:layout_width="30dp"
+            android:layout_height="3dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Step 4 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:background="@drawable/rounded_button"
+                android:backgroundTint="#22C55E"
+                android:text="4"
+                android:textColor="#FFFFFF"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:textSize="12sp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/step_crops"
+                android:textSize="11sp"
+                android:textColor="#718096"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Separator -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:background="#F7FAFC"/>
+
+    <!-- Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#F7FAFC">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/select_your_crops"
+                android:textColor="#1A202C"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/select_all_apply"
+                android:textColor="#22C55E"
+                android:textSize="14sp" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:columnCount="2"
+                android:useDefaultMargins="true"
+                android:alignmentMode="alignMargins">
+
+                <!-- Crop Items -->
+                <CheckBox
+                    android:id="@+id/cbWheat"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/crop_wheat"
+                    android:paddingStart="12dp"
+                    android:textStyle="bold"
+                    android:textColor="#1A202C"
+                    android:buttonTint="#22C55E"/>
+
+                <CheckBox
+                    android:id="@+id/cbRice"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/crop_rice"
+                    android:paddingStart="12dp"
+                    android:textStyle="bold"
+                    android:textColor="#1A202C"
+                    android:buttonTint="#22C55E"/>
+
+                <CheckBox
+                    android:id="@+id/cbCotton"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/crop_cotton"
+                    android:paddingStart="12dp"
+                    android:textStyle="bold"
+                    android:textColor="#1A202C"
+                    android:buttonTint="#22C55E"
+                    android:layout_marginTop="16dp"/>
+
+                <CheckBox
+                    android:id="@+id/cbSugarcane"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/crop_sugarcane"
+                    android:paddingStart="12dp"
+                    android:textStyle="bold"
+                    android:textColor="#1A202C"
+                    android:buttonTint="#22C55E"
+                    android:layout_marginTop="16dp"/>
+
+                <CheckBox
+                    android:id="@+id/cbVeg"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/crop_vegetables"
+                    android:paddingStart="12dp"
+                    android:textStyle="bold"
+                    android:textColor="#1A202C"
+                    android:buttonTint="#22C55E"
+                    android:layout_marginTop="16dp"/>
+
+                <CheckBox
+                    android:id="@+id/cbFruits"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/crop_fruits"
+                    android:paddingStart="12dp"
+                    android:textStyle="bold"
+                    android:textColor="#1A202C"
+                    android:buttonTint="#22C55E"
+                    android:layout_marginTop="16dp"/>
+
+                <CheckBox
+                    android:id="@+id/cbPulses"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/crop_pulses"
+                    android:paddingStart="12dp"
+                    android:textStyle="bold"
+                    android:textColor="#1A202C"
+                    android:buttonTint="#22C55E"
+                    android:layout_marginTop="16dp"/>
+
+                <CheckBox
+                    android:id="@+id/cbOilseeds"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/crop_oilseeds"
+                    android:paddingStart="12dp"
+                    android:textStyle="bold"
+                    android:textColor="#1A202C"
+                    android:buttonTint="#22C55E"
+                    android:layout_marginTop="16dp"/>
+
+            </GridLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Footer -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:padding="24dp">
+
+        <Button
+            android:id="@+id/btnComplete"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/rounded_button"
+            android:backgroundTint="#22C55E"
+            android:text="@string/btn_complete_registration"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</LinearLayout>

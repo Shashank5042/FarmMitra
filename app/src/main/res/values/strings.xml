@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">FarmMitra</string>
+    <string name="app_title">Farm Mitra</string>
+    <string name="app_subtitle">Digital Farmer Support System</string>
+    <string name="btn_get_started">Get Started</string>
+
+    <string name="registration">Registration</string>
+    <string name="step_basic">Basic Information</string>
+    <string name="step_security">Security Settings</string>
+    <string name="step_location">Farm Location</string>
+    <string name="step_crops">Select Crops</string>
+    
+    <string name="select_your_crops">Which crops do you grow?</string>
+    <string name="select_all_apply">Choose all that apply to your farm</string>
+    
+    <string name="crop_wheat">Wheat</string>
+    <string name="crop_rice">Rice</string>
+    <string name="crop_cotton">Cotton</string>
+    <string name="crop_sugarcane">Sugarcane</string>
+    <string name="crop_vegetables">Vegetables</string>
+    <string name="crop_fruits">Fruits</string>
+    <string name="crop_pulses">Pulses</string>
+    <string name="crop_oilseeds">Oilseeds</string>
+    
+    <string name="btn_complete_registration">Confirm and Finish</string>
+    <string name="error_select_crop">Please pick at least one crop to continue</string>
+
+    <string name="hint_village">Village / Town Name</string>
+    <string name="hint_district">District Name</string>
+    <string name="hint_state">State Name</string>
+    <string name="btn_continue">Next Step</string>
+    <string name="error_all_fields">Please fill in all details</string>
+
+    <string name="error_password_short">Password is too short (min 6 chars)</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="hint_password">Create Password</string>
+    <string name="hint_confirm_password">Re-enter Password</string>
+
+    <string name="hint_name">Your Full Name</string>
+    <string name="hint_mobile">10-Digit Mobile Number</string>
+    <string name="error_name">Please enter your name</string>
+    <string name="error_mobile">Please enter a valid mobile number</string>
+
+    <string name="hint_farm_address">Full Farm Address</string>
+    <string name="hint_farm_area">Total Farm Area (in Acres)</string>
+    <string name="error_farm_address">Farm address is missing</string>
+    <string name="error_farm_area">Please enter a valid area</string>
+    <string name="msg_registration_completed">Welcome to Farm Mitra! Registration successful.</string>
+    <string name="btn_save">Save Details</string>
+
+    <string name="select_language">Preferred Language</string>
+    <string name="error_select_language">Choose a language to start</string>
+    <string name="login_prompt">Member already? Login here</string>
+    <string name="farm_details">Farm Details</string>
+
+    <!-- Onboarding Strings -->
+    <string name="skip">Skip</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_start">Get Started</string>
+    
+    <string name="onb_weather_title">Weather Forecast</string>
+    <string name="onb_weather_desc">Get accurate weather updates and alerts for your specific farm location.</string>
+    
+    <string name="onb_pest_title">Pest Management</string>
+    <string name="onb_pest_desc">Identify pests early and get recommended organic and chemical control measures.</string>
+    
+    <string name="onb_market_title">Market Rates</string>
+    <string name="onb_market_desc">Check real-time mandi prices for your crops across various local markets.</string>
+    
+    <string name="onb_irrigation_title">Smart Irrigation</string>
+    <string name="onb_irrigation_desc">Optimize water usage based on soil moisture and crop requirements.</string>
+
+    <string name="btn_locate_me">Get Current Location</string>
+    <string name="msg_location_fetched">Location updated successfully</string>
+    <string name="error_location_permission">Location permission denied</string>
+    <string name="error_location_fetch">Could not fetch location</string>
+
+    <!-- Dashboard Strings -->
+    <string name="farm_dashboard">Farm Dashboard</string>
+    <string name="add_farm">Add Farm</string>
+    <string name="greeting_ramesh">Good Morning, Ramesh!</string>
+    <string name="location_rampur">Rampur Village, UP</string>
+    <string name="farm_health_score">Farm Health Score</string>
+    <string name="score_85">85</string>
+    <string name="score_percent_85">85 %</string>
+    <string name="active_alerts">Active Alerts</string>
+    <string name="weather_alert">Weather Alert</string>
+    <string name="weather_alert_desc">Heavy rainfall expected tomorrow</string>
+    <string name="pest_alert">Pest Alert</string>
+    <string name="pest_alert_desc">Aphid risk detected in wheat</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="soil_health">Soil Health</string>
+    <string name="crop_plan">Crop Plan</string>
+    <string name="irrigation">Irrigation</string>
+    <string name="market_prices">Market Prices</string>
+    <string name="total_area_acres">Total Area (Acres)</string>
+    <string name="area_value">5.2</string>
+    <string name="active_crops_count">Active Crops</string>
+    <string name="crops_value">3</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_weather">Weather</string>
+    <string name="nav_pest">Pest</string>
+    <string name="nav_market">Market</string>
+    <string name="nav_profile">Profile</string>
+    <string name="desc_speaker">Voice Assistant</string>
+    <string name="desc_mic">Voice Input</string>
+
+    <!-- Login Validation Strings -->
+    <string name="error_invalid_mobile">Please enter a valid 10-digit mobile number</string>
+    <string name="error_empty_password">Please enter your password</string>
+
+    <string-array name="languages_array">
+        <item>English</item>
+        <item>Hindi</item>
+        <item>Tamil</item>
+        <item>Telugu</item>
+        <item>Kannada</item>
+        <item>Malayalam</item>
+        <item>Marathi</item>
+        <item>Gujarati</item>
+        <item>Punjabi</item>
+        <item>Bengali</item>
+        <item>Odia</item>
+        <item>Assamese</item>
+        <item>Urdu</item>
+    </string-array>
+</resources>

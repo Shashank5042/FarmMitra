@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green_primary">#22C55E</color>
+    <color name="green_light">#E5FFE9</color>
+    <color name="green_track">#4ADE80</color>
+    <color name="grey_light">#E2E8F0</color>
+    <color name="grey_text">#718096</color>
+    <color name="navy_dark">#1A202C</color>
+    
+    <!-- Alert Colors -->
+    <color name="alert_yellow_bg">#FFF7CC</color>
+    <color name="alert_yellow_icon_bg">#FEF3C7</color>
+    <color name="alert_red_bg">#FFE5E5</color>
+    <color name="alert_red_icon_bg">#FEE2E2</color>
+    
+    <!-- Quick Action Bgs -->
+    <color name="qa_blue_bg">#EBF4FF</color>
+    <color name="qa_green_bg">#F0FFF4</color>
+    <color name="qa_cyan_bg">#E0F2FE</color>
+    <color name="qa_orange_bg">#FFFAF0</color>
+</resources>
